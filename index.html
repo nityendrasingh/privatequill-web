@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrivateQuill — SunUp &amp; SunDown Personal Diary by Nity Labs</title>
+  <meta name="description" content="PrivateQuill is a calm, privacy-first personal diary app structured around daily SunUp (morning) and SunDown (evening) reflections." />
+  <style>
+    :root {
+      --bg: #f9f4ec;
+      --surface: #fffdf9;
+      --border: #e4d8c5;
+      --ink: #2b241e;
+      --muted: #786b5e;
+      --accent: #c67628;
+      --twilight: #141824;
+      --twilight-ink: #f0eae0;
+      --twilight-accent: #e3a857;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 72px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand span { color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 500;
+    }
+    nav a:hover { color: var(--accent); }
+    h1 {
+      font-size: clamp(32px, 5vw, 44px);
+      line-height: 1.18;
+      letter-spacing: -0.03em;
+      margin: 0 0 16px;
+    }
+    .lead {
+      font-size: 18px;
+      color: var(--muted);
+      margin: 0 0 36px;
+      max-width: 600px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-bottom: 40px;
+    }
+    .card {
+      border-radius: 18px;
+      padding: 24px;
+      border: 1px solid var(--border);
+    }
+    .card.sunup {
+      background: var(--surface);
+    }
+    .card.sundown {
+      background: var(--twilight);
+      color: var(--twilight-ink);
+      border-color: #2b334a;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+    .card.sundown .tag { color: var(--twilight-accent); }
+    .card h2 { margin: 0 0 8px; font-size: 20px; }
+    .card p { margin: 0; font-size: 15px; opacity: 0.88; }
+    .principles {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 28px;
+      margin-bottom: 40px;
+    }
+    .principles h3 { margin: 0 0 12px; font-size: 18px; }
+    .principles ul { margin: 0; padding-left: 20px; color: var(--muted); }
+    .principles li { margin-bottom: 8px; }
+    .principles strong { color: var(--ink); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">Private<span>Quill</span></a>
+      <nav><a href="./privacy.html">Privacy Policy</a></nav>
+    </header>
+
+    <h1>Two quiet moments.<br />Every single day.</h1>
+    <p class="lead">
+      PrivateQuill is a calm, offline-first personal diary built by <strong>Nity Labs</strong> around a simple two-part daily rhythm: <strong>SunUp</strong> for your morning thoughts and <strong>SunDown</strong> for evening reflection.
+    </p>
+
+    <div class="cards">
+      <div class="card sunup">
+        <div class="tag">Morning · SunUp</div>
+        <h2>Begin with clarity</h2>
+        <p>A warm, sunlit linen space to set intentions, capture fresh ideas, and check in with your mindset before the day accelerates.</p>
+      </div>
+      <div class="card sundown">
+        <div class="tag">Evening · SunDown</div>
+        <h2>Unwind &amp; close the loop</h2>
+        <p>A calm twilight canvas to reflect on how your day unfolded—with an optional collapsible peek back at your morning SunUp note.</p>
+      </div>
+    </div>
+
+    <div class="principles">
+      <h3>Built for quiet privacy</h3>
+      <ul>
+        <li><strong>On-device first:</strong> Your diary entries stay on your device—no account required, no ads, and no tracking SDKs.</li>
+        <li><strong>Dual-dot calendar:</strong> Glance at your month and see your morning and evening writing rhythm at a glance.</li>
+        <li><strong>Fast local search:</strong> Filter past thoughts by <em>All</em>, <em>SunUp</em>, or <em>SunDown</em>.</li>
+      </ul>
+    </div>
+
+    <footer>
+      <span>© 2026 Nity Labs · PrivateQuill</span>
+      <span><a href="./privacy.html">Privacy Policy</a> · <a href="mailto:nityendrasingh@gmail.com">Contact</a></span>
+    </footer>
+  </div>
+</body>
+</html>

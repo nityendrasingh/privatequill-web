@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PrivateQuill — SunUp &amp; SunDown Personal Diary by Nity Labs</title>
-  <meta name="description" content="PrivateQuill is a calm, privacy-first personal diary app structured around daily SunUp (morning) and SunDown (evening) reflections." />
+  <title>PrivateQuill — Where daily reflections grow into lifelong streams</title>
+  <meta name="description" content="PrivateQuill — Where daily reflections grow into lifelong streams. A calm, private diary built around SunUp, SunDown, and multi-year Life Streams by Nity Labs." />
   <style>
     :root {
       --bg: #f9f4ec;
@@ -26,7 +26,7 @@
       line-height: 1.65;
     }
     .wrap {
-      max-width: 760px;
+      max-width: 780px;
       margin: 0 auto;
       padding: 56px 24px 72px;
     }
@@ -63,11 +63,11 @@
       font-size: 18px;
       color: var(--muted);
       margin: 0 0 36px;
-      max-width: 600px;
+      max-width: 620px;
     }
     .cards {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 18px;
       margin-bottom: 40px;
     }
@@ -83,6 +83,9 @@
       background: var(--twilight);
       color: var(--twilight-ink);
       border-color: #2b334a;
+    }
+    .card.streams {
+      background: linear-gradient(155deg, #fffdf9 0%, #f5ecdc 100%);
     }
     .tag {
       display: inline-block;
@@ -128,30 +131,35 @@
       <nav><a href="./privacy.html">Privacy Policy</a></nav>
     </header>
 
-    <h1>Two quiet moments.<br />Every single day.</h1>
+    <h1>Where daily reflections grow into lifelong streams.</h1>
     <p class="lead">
-      PrivateQuill is a calm, offline-first personal diary built by <strong>Nity Labs</strong> around a simple two-part daily rhythm: <strong>SunUp</strong> for your morning thoughts and <strong>SunDown</strong> for evening reflection.
+      PrivateQuill is a calm, privacy-first personal diary by <strong>Nity Labs</strong>—built around daily <strong>SunUp</strong> &amp; <strong>SunDown</strong> check-ins and multi-year <strong>Streams</strong> for the journeys that matter most.
     </p>
 
     <div class="cards">
       <div class="card sunup">
         <div class="tag">Morning · SunUp</div>
         <h2>Begin with clarity</h2>
-        <p>A warm, sunlit linen space to set intentions, capture fresh ideas, and check in with your mindset before the day accelerates.</p>
+        <p>A warm linen space to capture fresh morning thoughts, set intentions, and check in before the day accelerates.</p>
       </div>
       <div class="card sundown">
         <div class="tag">Evening · SunDown</div>
         <h2>Unwind &amp; close the loop</h2>
-        <p>A calm twilight canvas to reflect on how your day unfolded—with an optional collapsible peek back at your morning SunUp note.</p>
+        <p>A calm twilight canvas to reflect on your day—with a collapsible peek back at your morning SunUp note.</p>
+      </div>
+      <div class="card streams">
+        <div class="tag">Multi-Year · Streams</div>
+        <h2>Follow lifelong journeys</h2>
+        <p>Chain thoughts across months and years—parenting, health, craft, or anything personal—with starred milestones and book-order reading.</p>
       </div>
     </div>
 
     <div class="principles">
       <h3>Built for quiet privacy</h3>
       <ul>
-        <li><strong>On-device first:</strong> Your diary entries stay on your device—no account required, no ads, and no tracking SDKs.</li>
-        <li><strong>Dual-dot calendar:</strong> Glance at your month and see your morning and evening writing rhythm at a glance.</li>
-        <li><strong>Fast local search:</strong> Filter past thoughts by <em>All</em>, <em>SunUp</em>, or <em>SunDown</em>.</li>
+        <li><strong>On-device first:</strong> Write offline with zero accounts, zero ads, and zero tracking SDKs.</li>
+        <li><strong>Your own Google Drive backup:</strong> Optionally back up directly to <code>My Drive / PrivateQuill</code>—Nity Labs has no servers and never sees your journal.</li>
+        <li><strong>Dual-dot calendar &amp; instant search:</strong> See your daily rhythm at a glance and find past reflections quickly.</li>
       </ul>
     </div>
 
